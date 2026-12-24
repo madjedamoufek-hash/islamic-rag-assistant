@@ -3,7 +3,9 @@ import os
 import re
 import time
 from collections import defaultdict
+from dotenv import load_dotenv
 
+load_dotenv(dotenv_path="/home/majeda/islamic-rag-assistant/.env")
 from google import genai
 from google.genai import types
 
